@@ -175,3 +175,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   "copies", red stamp). Re-framed as the page's own "NutraEssence vs Other Brands" comparison: right title "Other Brands", plain grey
   generic jar, no stamp, no "fake/copy" words. Variables now: H2 titles "Ours" / "Typical Pumpkin Seed Oil" · H3 a small grey tag
   "LOW DOSE" on the generic jar.
+- **Revision 2 (owner):** another image model accepted the original prompt; owner wants a closer 1:1 imitation of the swipe. Final H1 =
+  swipe layout kept: "NutraEssence's / Pumpkin Seed Oil" left, marketplace names "amazon  ebay" as plain text top-right (owner's choice;
+  confirm we don't sell there), blurred version of OUR jar with red "FAKE" stamp, ✅/❌ rows (ingredients, dose, process, guarantee),
+  orange VS circle, no CTA. H2 (titles) and H3 (stamp "UNDERDOSED") edits as first given.
