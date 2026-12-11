@@ -97,7 +97,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Review sources:** all 3 from the product-page review widget (read 2026-12-11), shortened only, not reworded; not checked against a Shopify export (none in data/reviews yet).
 - **Flags:** the quote is real; the woman is AI and is NOT the reviewer → no name on the sign; tick Meta's AI-content label (claims guide).
 
-## Ad 6 · MENO_A39_P0_STAT (H1 shedding, H2 fuller, H3 hand) · status: prompts given 2026-12-11
+## Ad 6 · MENO_A39_P0_STAT (H1 shedding, H2 fuller, H3 baby hairs: headlines only) · status: prompts given 2026-12-11
 - **Swipe:** bioroot labs turmeric "If your pain doesn't budge in 60 days, we'll buy your bottle back. No awkward questions" (4:5, plain
   light background, big left-aligned headline + one witty subline, product bottom-right with capsule spill, "Trusted by thousands" + stars bottom-left)
 - **Concept:** guarantee-as-headline (risk reversal), minimal, product-led
@@ -107,7 +107,8 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   (page: "We'll refund every penny. No hassle. No questions. No forms or photos required.")
 - **Design:** 4:5, warm cream background, ink Poppins text left-aligned, "every penny" in brand orange, real jar bottom-right with
   softgels spilled, yellow stars (not Trustpilot green)
-- **Variables:** H2 = headline outcome only ("If your hair doesn't look fuller in 90 days, …") · H3 = visual only (a woman's hand, 50s,
-  holding the jar instead of the jar standing alone)
+- **Variables:** H2 = headline outcome only ("If your hair doesn't look fuller in 90 days, …") · H3 = headline outcome only (owner: same image, headlines only):
+  "If you don't see baby hairs filling in within 90 days, …" (the page's guarantee names all three outcomes: less shedding,
+  baby hairs filling in, visibly fuller hair)
 - **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept guarantee headline / risk reversal ·
-  offer guarantee · proof customers + rating · mechanism none · people none (H3 hand) · palette cream + ink + brand orange
+  offer guarantee · proof customers + rating · mechanism none · people none · palette cream + ink + brand orange
