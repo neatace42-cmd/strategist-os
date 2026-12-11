@@ -80,7 +80,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Draft taxonomy tags:** segment MENO · funnel MOF/BOF · objective sales · format static · concept honest guarantee + progress panels ·
   offer guarantee · proof timeline + guarantee · mechanism none · people hands only · palette cream/warm + brand orange
 
-## Ad 5 · MENO_A38_P0_STAT (H1, H2, H3 = three real reviews, same street) · status: prompts given 2026-12-11
+## Ad 5 · MENO_A38_P0_STAT (H1, H2, H3 = three real reviews, same street) · status: APPROVED by owner 2026-12-11
 - **Swipe:** gummies "cardboard sign" testimonial (woman ~55 on a sunny small-town main street holding a handwritten sign with a
   first-person review; no product shown)
 - **Concept:** handwritten-sign testimonial, lo-fi, native-feeling
@@ -94,4 +94,20 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   "Ive struggled with hormonal hair loss during menopause and nothing helped until now. Within a month I started seeing baby hairs again"
 - **Draft taxonomy tags:** segment MENO · funnel MOF · objective sales/engagement · format static · concept handwritten-sign testimonial ·
   offer none · proof real review · mechanism none · people AI woman (late 50s) · palette natural daylight
+- **Review sources:** all 3 from the product-page review widget (read 2026-12-11), shortened only, not reworded; not checked against a Shopify export (none in data/reviews yet).
 - **Flags:** the quote is real; the woman is AI and is NOT the reviewer → no name on the sign; tick Meta's AI-content label (claims guide).
+
+## Ad 6 · MENO_A39_P0_STAT (H1 shedding, H2 fuller, H3 hand) · status: prompts given 2026-12-11
+- **Swipe:** bioroot labs turmeric "If your pain doesn't budge in 60 days, we'll buy your bottle back. No awkward questions" (4:5, plain
+  light background, big left-aligned headline + one witty subline, product bottom-right with capsule spill, "Trusted by thousands" + stars bottom-left)
+- **Concept:** guarantee-as-headline (risk reversal), minimal, product-led
+- **Final words (H1):** "If your shedding doesn't slow down in 90 days, we'll refund every penny. No forms. No photos." ·
+  subline "Three months from now, you'll either see less hair in your brush, or have every penny back." ·
+  proof "Trusted by 45,000+ women" + 5 stars · "Rated 4.8"
+  (page: "We'll refund every penny. No hassle. No questions. No forms or photos required.")
+- **Design:** 4:5, warm cream background, ink Poppins text left-aligned, "every penny" in brand orange, real jar bottom-right with
+  softgels spilled, yellow stars (not Trustpilot green)
+- **Variables:** H2 = headline outcome only ("If your hair doesn't look fuller in 90 days, …") · H3 = visual only (a woman's hand, 50s,
+  holding the jar instead of the jar standing alone)
+- **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept guarantee headline / risk reversal ·
+  offer guarantee · proof customers + rating · mechanism none · people none (H3 hand) · palette cream + ink + brand orange
