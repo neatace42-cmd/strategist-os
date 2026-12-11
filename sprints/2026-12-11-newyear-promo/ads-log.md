@@ -179,3 +179,5 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   swipe layout kept: "NutraEssence's / Pumpkin Seed Oil" left, marketplace names "amazon  ebay" as plain text top-right (owner's choice;
   confirm we don't sell there), blurred version of OUR jar with red "FAKE" stamp, ✅/❌ rows (ingredients, dose, process, guarantee),
   orange VS circle, no CTA. H2 (titles) and H3 (stamp "UNDERDOSED") edits as first given.
+- **Owner 2026-12-11:** CONFIRMED we do not sell on Amazon or eBay (also closes Ad 7 flag 1). Exception to the no-CTA rule for this ad:
+  bottom pill "Shop The Real NutraEssence" (as the swipe). Still open: do copies of our product actually exist (Ad 7 flag 2)?
