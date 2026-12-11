@@ -66,7 +66,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   offer guarantee · proof timeline (page) + guarantee · mechanism none · people none · palette white + brand orange
 - **Flags:** a week-by-week strip implies typical results; the weeks come from the page's own timeline. No disclaimer on the image (owner rule).
 
-## Ad 4 · MENO_A37_P0_STAT (H1 palm, H2 headline, H3 pillow) · status: prompts given 2026-12-11
+## Ad 4 · MENO_A37_P0_STAT (H1 palm, H2 headline, H3 pillow) · status: APPROVED by owner 2026-12-11
 - **Swipe:** Neptune tallow balm "No fake promises. Look 5 years younger or your money back." (3-line headline, open jar with the
   lid leaning on it, soft fabric background, row of 4 close-up panels 24hrs / Day 7 / Day 14 / Day 30)
 - **Concept:** honest-guarantee headline + close-up progress panels. Skin close-ups → close-ups of shed grey hair in her palm
@@ -79,3 +79,18 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   (grey hairs on a white pillowcase in the morning, fewer each time)
 - **Draft taxonomy tags:** segment MENO · funnel MOF/BOF · objective sales · format static · concept honest guarantee + progress panels ·
   offer guarantee · proof timeline + guarantee · mechanism none · people hands only · palette cream/warm + brand orange
+
+## Ad 5 · MENO_A38_P0_STAT (H1 street, H2 quote, H3 setting) · status: prompts given 2026-12-11
+- **Swipe:** gummies "cardboard sign" testimonial (woman ~55 on a sunny small-town main street holding a handwritten sign with a
+  first-person review; no product shown)
+- **Concept:** handwritten-sign testimonial, lo-fi, native-feeling
+- **Sign text (H1), REAL review from the product page, word for word:** "I started these during menopause when my hair was thinning
+  at the crown. After about 2 months I noticed less breakage and way more volume."
+- **Design:** woman late 50s, grey-blonde shoulder-length hair, white blouse, sunny US main street, sign in black marker on cardboard;
+  product added (series is product-focused): the orange jar peeking out of her open tote bag
+- **Variables:** H2 = sign text only (real page review: "I have always had really thick hair but it started thinning really badly in
+  perimenopause. These have helped so much. After about 2 months my hair feels fuller again and the texture is better.") ·
+  H3 = setting only (her front porch, suburban street)
+- **Draft taxonomy tags:** segment MENO · funnel MOF · objective sales/engagement · format static · concept handwritten-sign testimonial ·
+  offer none · proof real review · mechanism none · people AI woman (late 50s) · palette natural daylight
+- **Flags:** the quote is real; the woman is AI and is NOT the reviewer → no name on the sign; tick Meta's AI-content label (claims guide).
