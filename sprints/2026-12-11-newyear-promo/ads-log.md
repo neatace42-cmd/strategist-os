@@ -49,7 +49,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Flags:** "WAS" dropped (owner). H2/H3 left side ("1 jar · $29") is the pay-for-1 framing of B1G1, not a past price; a single jar is not sold at $29.
   Headline uses "deal" (not "price") so it fits all 3 offers and the headline stays constant.
 
-## Ad 3 · MENO_A36_P0_STAT (H1 brush, H2 her 12 weeks, H3 drain) · status: prompts given 2026-12-11
+## Ad 3 · MENO_A36_P0_STAT (H1 brush, H2 her 12 weeks, H3 drain) · status: APPROVED by owner 2026-12-11
 - **Swipe:** Lunisk pinhole glasses "See the Difference or It's FREE!" (dark header with logo, product centred with reflection,
   "Week 1–4" row of eye charts going from blurry to sharp)
 - **Concept:** progress-over-time strip + guarantee ("or it's free"); our "test chart" = the hairbrush getting cleaner
@@ -65,3 +65,17 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Draft taxonomy tags:** segment MENO · funnel MOF/BOF · objective sales · format static · concept progress timeline + risk reversal ·
   offer guarantee · proof timeline (page) + guarantee · mechanism none · people none · palette white + brand orange
 - **Flags:** a week-by-week strip implies typical results; the weeks come from the page's own timeline. No disclaimer on the image (owner rule).
+
+## Ad 4 · MENO_A37_P0_STAT (H1 palm, H2 headline, H3 pillow) · status: prompts given 2026-12-11
+- **Swipe:** Neptune tallow balm "No fake promises. Look 5 years younger or your money back." (3-line headline, open jar with the
+  lid leaning on it, soft fabric background, row of 4 close-up panels 24hrs / Day 7 / Day 14 / Day 30)
+- **Concept:** honest-guarantee headline + close-up progress panels. Skin close-ups → close-ups of shed grey hair in her palm
+  after running her fingers through (page review: "My hair used to come out in handfuls when I showered"). No scalp.
+- **Final words (H1):** "No fake promises. / Fuller-looking hair in 90 days / or your money back." ("your money back" orange) ·
+  panels "Day 1 · Day 14 · Day 30 · Day 90"
+- **Design:** warm cream linen background, light wood surface, the real jar open (lid leaning against it) with softgels visible,
+  a few softgels on the surface, 4 rounded close-up panels of an open palm with fewer grey strands each time, Poppins
+- **Variables:** H2 = headline only ("No fake promises. / Less shedding in 90 days / or your money back.") · H3 = panel picture only
+  (grey hairs on a white pillowcase in the morning, fewer each time)
+- **Draft taxonomy tags:** segment MENO · funnel MOF/BOF · objective sales · format static · concept honest guarantee + progress panels ·
+  offer guarantee · proof timeline + guarantee · mechanism none · people hands only · palette cream/warm + brand orange
