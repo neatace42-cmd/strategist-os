@@ -20,3 +20,4 @@
 | AI-people policy approval (disclose; no results from AI people) | Every round-1 video uses AI characters | Owner |
 | May GLP-1 ads use the "45,000+ customers" badge? | Not GLP-1-specific; left out of round 1 | Owner |
 | Exact US price behind "$29" (subscribe price? which bundle?) and the subscription discount %. Store data (seed-3.json, 2026-12-11) has no $29 variant; B1G1 60×2 = $39.00 one-time | The ad must match what a US shopper pays at checkout; if $29 needs a subscription the ad must say so | Owner (check with a US VPN or the subscription app) |
+| Do copycat versions of our jar/brand actually exist online? (Ads 7 and 10 say so) | "FAKE" and "copycats" are factual claims in those ads | Owner |
