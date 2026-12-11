@@ -157,7 +157,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   supply length · offer bundles · proof none (math) · mechanism none · people hands (50s) · palette cream + brand orange
 - **Note:** no per-day price: with the live prices the bigger bundles cost slightly MORE per day ($0.48 / $0.56 / $0.58), so per-day math would hurt.
 
-## Ad 10 · MENO_A43_P0_STAT (H1 control, H2 titles, H3 stamp) · status: prompts given 2026-12-11
+## Ad 10 · MENO_A43_P0_STAT (H1 real vs fake jar, H2 fake pouch, H3 fake bottle) · status: APPROVED by owner 2026-12-11
 - **Swipe:** Sorviq Miracle Balm "real vs fake" split (left: real product + ✅ list; right: Amazon/eBay logos, blurred copy with a red
   "FAKE" stamp + ❌ list; VS circle; "Shop The Real…" button)
 - **Concept:** us vs copies split comparison. Rows = the product page's own "NutraEssence vs Other Brands" table. No Amazon/eBay logos
@@ -186,3 +186,16 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **H1 (version A) APPROVED by owner 2026-12-11.** Variables changed (owner): H2 = the fake-side product is a white POUCH (owner's
   reference image) · H3 = the fake-side product is a BOTTLE (owner's reference image). Titles, lists, logos, stamp, CTA same as A.
   Reference images used for shape only: blurred, no readable brand (a real brand under a "FAKE" stamp = defamation risk).
+
+## Ad 11 · MENO_A44_P0_STAT (H1 control, H2 subline, H3 time labels) · status: prompts given 2026-12-11
+- **Swipe:** Stomach Soothe "DAY 1 vs DAY 21" (4:5, diagonal split: light yellow left / dark green right, same pouch on both sides,
+  yellow VS circle, problem bullets left, result bullets right)
+- **Concept:** day 1 vs day 90 split, same product both sides, problems → results in her words
+- **Final words (H1):** "DAY 1 / OF NUTRAESSENCE" vs "DAY 90 / OF NUTRAESSENCE" · left: "Hair in the brush every morning" / "Clumps in the
+  shower drain" / "A wider part line" / "Always tying it back" · right: "Less hair in the brush" / "A cleaner drain" / "Baby hairs
+  filling in" / "Wearing it down again" (from page reviews + FAQ timeline; "full 90 days" = page FAQ)
+- **Design:** 4:5 diagonal split, left warm cream #FAF6F3, right brand orange #D0551C (deep #CB4B18 edge), same real jar both sides
+  (left: softgels in a small wooden dish; right: softgels spilling from a wooden scoop), white VS circle, no CTA
+- **Variables (text only):** H2 = subline "OF 2 SOFTGELS A DAY" on both sides · H3 = labels "WEEK 1" / "WEEK 12"
+- **Draft taxonomy tags:** segment MENO · funnel MOF · objective sales · format static · concept day 1 vs day 90 split · offer none ·
+  proof timeline (page) · mechanism none · people none · palette cream + brand orange
