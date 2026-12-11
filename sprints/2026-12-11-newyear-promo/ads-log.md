@@ -39,6 +39,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
     centre jar removed, orange "SAME PRICE →" circle in its place · labels "1 JAR · $29" / "NOW 2 JARS · SAME $29"
   H3 B2G2 (same jar layout): left 2 REAL jars, the left price label struck through → right 4 real orange jars · labels "2 JARS · $67" / "NOW 4 JARS · SAME $67"
     (owner reversed the earlier "no money in B2G2")
+  H2/H3 empty top-left space: filled with a rating seal "★★★★★ 4.8 RATED · 45,000+ WOMEN" mirroring the guarantee badge (same in H2 and H3).
   H1 approved by owner 2026-12-11.
   Owner rule: no mention of auto-refill in the ads. Note: Auto-Refills is ticked by default on the page, so $29 / $67 are the prices a shopper sees first.
 - **Design:** white → cream background, faint thin orange line pattern in the corners, centre = one real jar (same in all 3),
