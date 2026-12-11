@@ -59,7 +59,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Design:** white background, header strip with the real logo + thin orange line, one real jar centred with a soft
   reflection, row of 4 identical hairbrushes with less shed hair each week, Poppins, ink text, key words bold
 - **Variable = the progress picture (owner 2026-12-11):** H1 hairbrush getting cleaner · H2 ponytail getting fuller (close-up of the
-  ponytail in a hair elastic, head cropped out; elastic wraps 3 → 2 times; headline "See Fuller Hair or It's FREE!") · H3 shower drain getting cleaner
+  ponytail in a hair elastic, head cropped out; elastic wraps 3 → 2 times; headline unchanged) · H3 shower drain getting cleaner
 - **Draft taxonomy tags:** segment MENO · funnel MOF/BOF · objective sales · format static · concept progress timeline + risk reversal ·
   offer guarantee · proof timeline (page) + guarantee · mechanism none · people none · palette white + brand orange
 - **Flags:** a week-by-week strip implies typical results; the weeks come from the page's own timeline. No disclaimer on the image (owner rule).
