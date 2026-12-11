@@ -30,13 +30,17 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Concept:** price-drop / old-vs-new comparison, product-led
 - **Final words (all):** headline "SAME DAILY RITUAL. / A VERY DIFFERENT DEAL." ("VERY DIFFERENT DEAL" orange italic) ·
   badge "90-DAY MONEY-BACK GUARANTEE" · bottom line "FULLER-LOOKING HAIR, WITHOUT THE CLINIC PRICE."
-- **Variable = the offer (left number / right number / labels):**
-  H1 price: "$79" cracked + slashed → "$29" · labels "WAS $79.95" / "NOW $29"
-  H2 B1G1: "1" cracked + slashed → "2" · labels "BEFORE: 1 JAR" / "NOW: 2 JARS · BUY 1 GET 1 FREE"
-  H3 B2G2: "2" cracked + slashed → "4" · labels "BEFORE: 2 JARS" / "NOW: 4 JARS · BUY 2 GET 2 FREE"  (owner: NO money value anywhere in B2G2)
+- **Prices CONFIRMED on the live US page (browser, 2026-12-11):** with "Save More with Automatic Refills" ticked (the default):
+  B1G1 $29 (strike $78) · B2G2 $67 (strike $154) · B3G3 $105 (strike $230). Unticked (one-time): $39 · $77 · $115.
+  Whole dollars, no cents (store prices are .00; auto-refill takes $10 off). So $29 and $67 are SUBSCRIPTION prices.
+- **Variable = the offer (owner revision 2026-12-11: no "WAS" anywhere):**
+  H1 price: "$39" cracked + slashed → "$29" · labels "ONE-TIME $39" / "WITH AUTO-REFILLS $29"
+  H2 B1G1: "1" cracked + slashed → "2" · labels "1 JAR · $29" / "2 JARS · SAME $29"
+  H3 B2G2: "2" cracked + slashed → "4" · labels "2 JARS · $67" / "4 JARS · SAME $67" (owner reversed the earlier "no money in B2G2")
+  All 3: small line under the bottom line "Prices with Auto-Refills. Cancel anytime."
 - **Design:** white → cream background, faint thin orange line pattern in the corners, centre = one real jar (same in all 3),
   old number pale stone-grey cracked 3D with an ink slash, new number glossy 3D brand orange #D0551C, ink starburst badge, Poppins
 - **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept price-drop comparison (was/now) ·
   seasonal none on image · offer price point / B1G1 / B2G2 · proof guarantee · mechanism none · people none · palette brand light
-- **Flags:** "WAS $79.95" = the site's compare-at price; a "was" price must be a real earlier selling price (FTC). $29 to confirm at US checkout.
+- **Flags:** "WAS" dropped (owner). H2/H3 left side ("1 jar · $29") is the pay-for-1 framing of B1G1, not a past price; a single jar is not sold at $29.
   Headline uses "deal" (not "price") so it fits all 3 offers and the headline stays constant.
