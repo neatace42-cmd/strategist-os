@@ -128,7 +128,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **FLAGS (owner must confirm before launch):** (1) we really do NOT sell on Amazon, Walmart or anywhere else; (2) copycats using our
   name or look really exist. Both are factual claims in the ad; if either is false, the ad is misleading.
 
-## Ad 8 · MENO_A41_P0_STAT (H1 free, H2 price, H3 supply: offer text only) · status: prompts given 2026-12-11
+## Ad 8 · MENO_A41_P0_STAT (H1 free, H2 price, H3 supply: offer text only) · status: APPROVED by owner 2026-12-11
 - **Swipe:** Rosabella beetroot B1G1 (9:16, dark moody background, logo top-right, "BUY ONE" pill + huge "GET ONE FREE" with glowing
   "FREE", 3 icon bullets, 2 bottles on a wooden pedestal, "SHOP NOW" pill, bottom banner "Free shipping over $50. 90-day money-back.")
 - **Concept:** dark premium offer static, product hero, B1G1
@@ -141,3 +141,16 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   (B1G1 = 60 × 2 = 2-month supply, store data; $29 = live page price)
 - **Draft taxonomy tags:** segment MENO (broad) · funnel BOF · objective sales · format static · concept dark premium offer hero ·
   offer B1G1 / price / supply framing · proof dose + testing + guarantee · mechanism none · people none · palette dark + brand orange
+
+## Ad 9 · MENO_A42_P0_STAT (H1 control, H2 band text, H3 prices in columns) · status: prompts given 2026-12-11
+- **Swipe:** Coastal Girl conditioner "1 BOTTLE = 290 PUMPS" (4:5, close-up of hands pumping the bottle, soft cream bathroom, a light
+  band with the headline, 3 columns "Fine / Medium / Thick hair" with strand icons and how many months it lasts)
+- **Concept:** value math / "how long it lasts", hands + product, our columns = the 3 bundles on the page
+- **Final words (H1):** band "1 JAR = 60 SOFTGELS" · columns (jar icons 2 / 4 / 6): "BUY 1 GET 1 · 2 Months" / "BUY 2 GET 2 · 4 Months" /
+  "BUY 3 GET 3 · 6 Months" (store data: 60 softgels per jar, 2 a day = 30 days; bundles 120 / 240 / 360 softgels)
+- **Design:** 4:5, a woman's hands (50s, natural nails, thin gold ring, pearl bracelet) holding the open real jar and tipping 2 softgels
+  into her palm, soft blurred cream bathroom, translucent cream band, deep-brown/ink text, thin orange jar icons, no CTA
+- **Variables (text only):** H2 = band "2 SOFTGELS A DAY. THAT'S IT." · H3 = columns add the live prices "$29 / $67 / $105"
+- **Draft taxonomy tags:** segment MENO (broad) · funnel BOF · objective sales (AOV: bigger bundles) · format static · concept value math /
+  supply length · offer bundles · proof none (math) · mechanism none · people hands (50s) · palette cream + brand orange
+- **Note:** no per-day price: with the live prices the bigger bundles cost slightly MORE per day ($0.48 / $0.56 / $0.58), so per-day math would hurt.
