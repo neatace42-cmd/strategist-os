@@ -66,8 +66,10 @@ Rated 4.8 by 45,000+ women."
 ## 5. Production notes for the Studio
 - **Format:** `static`, mode **Imitate** (upload the KoalaCloth swipe) + the words above as "our message". Objective:
   **sales**. Landing page: mynutraessence.com/products/seed-3. Sizes 1:1 (as the swipe), 4:5, 9:16.
-- **Colours:** cream background (soft gradient as in the swipe); the top band is **ink/dark, not orange**, so the orange jars pop.
-  Burst red-orange. Stamp in a muted brand tone (not green).
+- **Colours (website theme, Brand Kit v0.1 on Drive):** top band NutraEssence orange `#D0551C` (as the site's top bar);
+  background white fading to warm cream `#FAF6F3`; text ink `#121212`; stars `#FFC107`; burst ink `#121212` with white
+  text and an orange ring (an orange burst would vanish against the orange jars); stamp outlined in orange `#D0551C`;
+  CTA pill orange `#D0551C` with white text (as the site's "Add to cart"). Font Poppins Bold / ExtraBold.
 - **Product:** **2 real jars** (Buy 1 Get 1), lid closed, label legible, from the product photo; a small spill of
   softgels in front. Jars bottom-left, big, like the swipe's bundle.
 - Make H1 first; H2 and H3 are edits of H1 (headline text only / burst text only), so nothing else drifts.
