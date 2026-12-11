@@ -181,3 +181,5 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   orange VS circle, no CTA. H2 (titles) and H3 (stamp "UNDERDOSED") edits as first given.
 - **Owner 2026-12-11:** CONFIRMED we do not sell on Amazon or eBay (also closes Ad 7 flag 1). Exception to the no-CTA rule for this ad:
   bottom pill "Shop The Real NutraEssence" (as the swipe). Still open: do copies of our product actually exist (Ad 7 flag 2)?
+- **Revision 3 (owner):** real Amazon + eBay logos top-right (owner's call; trademark use noted), smaller CTA pill, backgrounds = one brand
+  tint: real side slightly darker peach #F6D3BD, fake side lighter #FCF1EA.
