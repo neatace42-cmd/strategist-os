@@ -145,9 +145,11 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 ## Ad 9 · MENO_A42_P0_STAT (H1 control, H2 band text, H3 prices in columns) · status: prompts given 2026-12-11
 - **Swipe:** Coastal Girl conditioner "1 BOTTLE = 290 PUMPS" (4:5, close-up of hands pumping the bottle, soft cream bathroom, a light
   band with the headline, 3 columns "Fine / Medium / Thick hair" with strand icons and how many months it lasts)
-- **Concept:** value math / "how long it lasts", hands + product, our columns = the 3 bundles on the page
-- **Final words (H1):** band "1 JAR = 60 SOFTGELS" · columns (jar icons 2 / 4 / 6): "BUY 1 GET 1 · 2 Months" / "BUY 2 GET 2 · 4 Months" /
-  "BUY 3 GET 3 · 6 Months" (store data: 60 softgels per jar, 2 a day = 30 days; bundles 120 / 240 / 360 softgels)
+- **Concept:** value math / "how long it lasts"; swipe's "fine / medium / thick hair" columns re-made as HER GOAL (owner approved):
+  a softgel lasts the same for every hair type, so hair-type columns would be false; goal columns use the page's FAQ timeline
+  ("less hair in their brush within 2–4 weeks", "baby hairs … months 2–3", "visible thickness returns by months 4–6")
+- **Final words (H1):** band "1 JAR = 60 SOFTGELS" · columns (hair-strand icons 1 / 2 / 3): "LESS SHEDDING · 2 Months" /
+  "BABY HAIRS FILLING IN · 4 Months" / "VISIBLY FULLER HAIR · 6 Months" (= the 2 / 4 / 6-month bundles)
 - **Design:** 4:5, a woman's hands (50s, natural nails, thin gold ring, pearl bracelet) holding the open real jar and tipping 2 softgels
   into her palm, soft blurred cream bathroom, translucent cream band, deep-brown/ink text, thin orange jar icons, no CTA
 - **Variables (text only):** H2 = band "2 SOFTGELS A DAY. THAT'S IT." · H3 = columns add the live prices "$29 / $67 / $105"
