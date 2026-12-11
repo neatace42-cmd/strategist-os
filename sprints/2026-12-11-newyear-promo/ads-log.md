@@ -24,7 +24,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Open:** confirm $29 at US checkout; optional edit = ink top band if too much orange
 - **Prompts:** full H1 prompt + H2/H3 edit prompts as given in chat on 2026-12-11 (orange-theme version); key specs captured above
 
-## Ad 2 · MENO_A35_P0_STAT (H1 price, H2 B1G1, H3 B2G2) · status: prompts given 2026-12-11
+## Ad 2 · MENO_A35_P0_STAT (H1 price, H2 B1G1, H3 B2G2) · status: APPROVED by owner 2026-12-11
 - **Swipe:** Rejuvia sleep spray "Same nightly ritual. A very different price." (cracked old price slashed on the left, product centre,
   big 3D new price on the right, starburst guarantee badge, "WAS / NOW" labels, one line at the bottom)
 - **Concept:** price-drop / old-vs-new comparison, product-led
@@ -48,3 +48,17 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   seasonal none on image · offer price point / B1G1 / B2G2 · proof guarantee · mechanism none · people none · palette brand light
 - **Flags:** "WAS" dropped (owner). H2/H3 left side ("1 jar · $29") is the pay-for-1 framing of B1G1, not a past price; a single jar is not sold at $29.
   Headline uses "deal" (not "price") so it fits all 3 offers and the headline stays constant.
+
+## Ad 3 · MENO_A36_P0_STAT (H1 brush, H2 headline, H3 visual) · status: prompts given 2026-12-11
+- **Swipe:** Lunisk pinhole glasses "See the Difference or It's FREE!" (dark header with logo, product centred with reflection,
+  "Week 1–4" row of eye charts going from blurry to sharp)
+- **Concept:** progress-over-time strip + guarantee ("or it's free"); our "test chart" = the hairbrush getting cleaner
+  (review on the page: "one day you realize your hairbrush is clean again"). No scalp, no before/after of a head (Meta rule).
+- **Final words (H1):** "See Less Shedding or It's FREE!" · "Week 2 · Week 4 · Week 8 · Week 12" (weeks from the page's timeline) ·
+  small line "90-Day Money-Back Guarantee"
+- **Design:** white background, header strip with the real logo + thin orange line, one real jar centred with a soft
+  reflection, row of 4 identical hairbrushes with less shed hair each week, Poppins, ink text, key words bold
+- **Variables:** H2 = headline only ("Less Hair in Your Brush or It's FREE!") · H3 = visual only (shower drain instead of brush)
+- **Draft taxonomy tags:** segment MENO · funnel MOF/BOF · objective sales · format static · concept progress timeline + risk reversal ·
+  offer guarantee · proof timeline (page) + guarantee · mechanism none · people none · palette white + brand orange
+- **Flags:** a week-by-week strip implies typical results; the weeks come from the page's own timeline. No disclaimer on the image (owner rule).
