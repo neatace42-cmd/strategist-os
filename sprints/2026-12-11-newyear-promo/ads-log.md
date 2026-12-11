@@ -142,7 +142,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Draft taxonomy tags:** segment MENO (broad) · funnel BOF · objective sales · format static · concept dark premium offer hero ·
   offer B1G1 / price / supply framing · proof dose + testing + guarantee · mechanism none · people none · palette dark + brand orange
 
-## Ad 9 · MENO_A42_P0_STAT (H1 control, H2 band text, H3 prices in columns) · status: prompts given 2026-12-11
+## Ad 9 · MENO_A42_P0_STAT (H1 control, H2 band text, H3 prices in columns) · status: DROPPED by owner 2026-12-11 (felt "1 jar = 60 softgels" clashes with "30 servings per container")
 - **Swipe:** Coastal Girl conditioner "1 BOTTLE = 290 PUMPS" (4:5, close-up of hands pumping the bottle, soft cream bathroom, a light
   band with the headline, 3 columns "Fine / Medium / Thick hair" with strand icons and how many months it lasts)
 - **Concept:** value math / "how long it lasts"; swipe's "fine / medium / thick hair" columns re-made as HER GOAL (owner approved):
@@ -156,3 +156,18 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Draft taxonomy tags:** segment MENO (broad) · funnel BOF · objective sales (AOV: bigger bundles) · format static · concept value math /
   supply length · offer bundles · proof none (math) · mechanism none · people hands (50s) · palette cream + brand orange
 - **Note:** no per-day price: with the live prices the bigger bundles cost slightly MORE per day ($0.48 / $0.56 / $0.58), so per-day math would hurt.
+
+## Ad 10 · MENO_A43_P0_STAT (H1 control, H2 titles, H3 stamp) · status: prompts given 2026-12-11
+- **Swipe:** Sorviq Miracle Balm "real vs fake" split (left: real product + ✅ list; right: Amazon/eBay logos, blurred copy with a red
+  "FAKE" stamp + ❌ list; VS circle; "Shop The Real…" button)
+- **Concept:** us vs copies split comparison. Rows = the product page's own "NutraEssence vs Other Brands" table. No Amazon/eBay logos
+  (trademarks; implies those stores sell fakes); no real competitor shown; no CTA button (series rule)
+- **Final words (H1):** left title "NutraEssence / Pumpkin Seed Oil" · right title "Look-Alike Copies Online" · stamp "FAKE" on a blurred
+  unbranded orange jar · ✅ "2,000 mg + 200 mg saw palmetto" / "Cold-pressed virgin oil" / "Third-party lab tested" / "90-day money-back
+  guarantee" · ❌ "Often only 500–1,000 mg" / "Heat or solvent-extracted" / "Testing rarely shown" / "30 days or no guarantee"
+- **Design:** 1:1 split, left warm cream/peach, right light grey, orange VS circle, real jar left, Poppins, no CTA
+- **Variables (text only):** H2 = titles "The Real One" / "The Copies" · H3 = stamp "UNDERDOSED" instead of "FAKE"
+- **Draft taxonomy tags:** segment MENO (broad) · funnel MOF/BOF · objective sales/trust · format static · concept us vs copies split ·
+  offer guarantee · proof dose + process + testing + guarantee · mechanism none · people none · palette cream/grey + brand orange
+- **FLAGS:** same as Ad 7 — owner to confirm copies of our product really exist (and, if used later, that we don't sell on Amazon);
+  "FAKE" accuses others; "UNDERDOSED" (H3) rests on the page's own comparison and is the safer word.
