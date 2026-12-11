@@ -171,3 +171,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   offer guarantee · proof dose + process + testing + guarantee · mechanism none · people none · palette cream/grey + brand orange
 - **FLAGS:** same as Ad 7 — owner to confirm copies of our product really exist (and, if used later, that we don't sell on Amazon);
   "FAKE" accuses others; "UNDERDOSED" (H3) rests on the page's own comparison and is the safer word.
+- **Revision 2026-12-11:** the image tool refused the H1 prompt ("violates our policies"; likely the counterfeit framing: "fake",
+  "copies", red stamp). Re-framed as the page's own "NutraEssence vs Other Brands" comparison: right title "Other Brands", plain grey
+  generic jar, no stamp, no "fake/copy" words. Variables now: H2 titles "Ours" / "Typical Pumpkin Seed Oil" · H3 a small grey tag
+  "LOW DOSE" on the generic jar.
