@@ -4,7 +4,7 @@ refresh_by: 2027-01-15
 source: ads-log.md (this folder) + taxonomy from the team's "Creative Roadmap" sheet (tabs Taxonomy, Concept Builder, and the
   coding used in existing static rows of "Creative Roadmap (New)")
 ---
-# New Year promo statics: hypotheses + taxonomy (10 ads; Ad 9 dropped; native not included)
+# New Year promo statics: hypotheses + taxonomy (10 ads: 1–8, 10, 11; Ad 9 dropped; native not included)
 
 ## Shared selections (same for every ad)
 | Field | Selection | Code |
@@ -30,6 +30,7 @@ source: ads-log.md (this folder) + taxonomy from the team's "Creative Roadmap" s
 | 7 "We're Sorry…" founder letter | MOF | Product Aware (MA4) | Static (ESIMG) | Founder Story (CAFS) | Authority | Fear / Concern (EMFC) |
 | 8 Dark B1G1 hero | BOF | Aware (MA5) | Static (ESIMG) | Offer / Promotion (CAOF) | Social Proof | Urgency (EMUR) |
 | 10 Real vs fake | BOF | Product Aware (MA4) | Static (ESIMG) | Competitive Comparison / Us vs Them (CAUT) | Comparison | Fear / Concern (EMFC) |
+| 11 Day 1 vs Day 90 | MOF | Product Aware (MA4) | Static (ESIMG) | Before & After / Transformation (CABA) | Reason-Why / Logic | Hope / Aspiration (EMHA) |
 
 ## Hypotheses (the "What are you testing / confidence" column) and confidence variation
 1. **Ad 1 (conf. A):** Testing the New Year bundle promo. A = "Your 2027 Hair Reset Pack" + B1G1, B = outcome headline, C = "$29" in the burst. Confidence in A: the fresh-start moment plus a free jar lowers the bar to start now.
@@ -41,6 +42,8 @@ source: ads-log.md (this folder) + taxonomy from the team's "Creative Roadmap" s
 7. **Ad 7 (conf. A):** Testing a founder letter warning about copies: A = "We're Sorry…", B = "A Warning From Our Founder", C = "Please Read Before You Buy Pumpkin Seed Oil". Confidence in A: the apology opener reads least like an ad.
 8. **Ad 8 (conf. A):** Testing offer framing on a dark premium hero: A = Buy One Get One Free, B = 2 jars for $29, C = 2-month supply for $29. Confidence in A: "FREE" is the strongest word for the live sale.
 9. **Ad 10 (conf. A):** Testing what the "fake" looks like next to our jar: A = blurred look-alike jar, B = white pouch, C = bottle. Confidence in A: a copy of our own jar makes "buy only from the website" feel urgent.
+
+10. **Ad 11 (conf. A):** Testing a Day 1 vs Day 90 split with the same jar on both sides, problems → everyday results. A = "DAY 1 / DAY 90 of NutraEssence", B = subline "of 2 softgels a day", C = "WEEK 1 / WEEK 12". Confidence in A: Day 90 matches the 90-day guarantee and the page's "full 90 days" advice.
 
 ## Ad names (fill G### with the next batch number; week W50 = 7–13 Dec 2026)
 Pattern used in the sheet: `S4P1-W50-NJ-G###)<var>-D1xPCxM2_AC7_MO-<funnel>-<MA>-ESIMG-<CA>-ST-IM-<EM>-VNJ-PDAE`
@@ -55,6 +58,7 @@ Pattern used in the sheet: `S4P1-W50-NJ-G###)<var>-D1xPCxM2_AC7_MO-<funnel>-<MA>
 | 7 | S4P1-W50-NJ-G###)A-D1xPCxM2_AC7_MO-MOF-MA4-ESIMG-CAFS-ST-IM-EMFC-VNJ-PDAE |
 | 8 | S4P1-W50-NJ-G###)A-D1xPCxM2_AC7_MO-BOF-MA5-ESIMG-CAOF-ST-IM-EMUR-VNJ-PDAE |
 | 10 | S4P1-W50-NJ-G###)A-D1xPCxM2_AC7_MO-BOF-MA4-ESIMG-CAUT-ST-IM-EMFC-VNJ-PDAE |
+| 11 | S4P1-W50-NJ-G###)A-D1xPCxM2_AC7_MO-MOF-MA4-ESIMG-CABA-ST-IM-EMHA-VNJ-PDAE |
 
 ## Open questions
 - Which strategist / editor codes to use (NJ / VNJ assumed) and the next G batch numbers.

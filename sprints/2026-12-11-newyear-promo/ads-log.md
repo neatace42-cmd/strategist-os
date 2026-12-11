@@ -187,7 +187,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   reference image) · H3 = the fake-side product is a BOTTLE (owner's reference image). Titles, lists, logos, stamp, CTA same as A.
   Reference images used for shape only: blurred, no readable brand (a real brand under a "FAKE" stamp = defamation risk).
 
-## Ad 11 · MENO_A44_P0_STAT (H1 control, H2 subline, H3 time labels) · status: prompts given 2026-12-11
+## Ad 11 · MENO_A44_P0_STAT (H1 control, H2 subline, H3 time labels) · status: done (owner: "statics are done"); in taxonomy
 - **Swipe:** Stomach Soothe "DAY 1 vs DAY 21" (4:5, diagonal split: light yellow left / dark green right, same pouch on both sides,
   yellow VS circle, problem bullets left, result bullets right)
 - **Concept:** day 1 vs day 90 split, same product both sides, problems → results in her words
