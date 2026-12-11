@@ -49,7 +49,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Flags:** "WAS" dropped (owner). H2/H3 left side ("1 jar · $29") is the pay-for-1 framing of B1G1, not a past price; a single jar is not sold at $29.
   Headline uses "deal" (not "price") so it fits all 3 offers and the headline stays constant.
 
-## Ad 3 · MENO_A36_P0_STAT (H1 brush, H2 ponytail, H3 drain) · status: prompts given 2026-12-11
+## Ad 3 · MENO_A36_P0_STAT (H1 brush, H2 her 12 weeks, H3 drain) · status: prompts given 2026-12-11
 - **Swipe:** Lunisk pinhole glasses "See the Difference or It's FREE!" (dark header with logo, product centred with reflection,
   "Week 1–4" row of eye charts going from blurry to sharp)
 - **Concept:** progress-over-time strip + guarantee ("or it's free"); our "test chart" = the hairbrush getting cleaner
@@ -58,9 +58,10 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   small line "90-Day Money-Back Guarantee"
 - **Design:** white background, header strip with the real logo + thin orange line, one real jar centred with a soft
   reflection, row of 4 identical hairbrushes with less shed hair each week, Poppins, ink text, key words bold
-- **Variable = the progress picture (owner 2026-12-11):** H1 hairbrush getting cleaner · H2 ponytail getting fuller (close-up of the
-  ponytail in a hair elastic, head cropped out; elastic wraps 3 → 2 times; owner: GREY/silver hair of an older woman;
-  headline changed to "See a Fuller Ponytail or It's FREE!", so H2 differs in picture + headline) · H3 shower drain getting cleaner (owner went back to the drain; part-line idea dropped)
+- **Variable = the progress picture (owner 2026-12-11):** H1 hairbrush getting cleaner · H2 (owner: ponytail dropped as too aggressive a transformation) = 4 everyday moments of the same woman (late 50s, grey/silver
+  hair), following the page's timeline: Week 2 brush with only a few strands · Week 4 notices baby hairs at her hairline in the
+  mirror · Week 8 her hairdresser comments · Week 12 hair down at dinner. Feeling, not growth. Captions from the page's timeline
+  wording. Headline "See the Difference or It's FREE!" (picture + headline differ from H1) · H3 shower drain getting cleaner (owner went back to the drain; part-line idea dropped)
 - **Draft taxonomy tags:** segment MENO · funnel MOF/BOF · objective sales · format static · concept progress timeline + risk reversal ·
   offer guarantee · proof timeline (page) + guarantee · mechanism none · people none · palette white + brand orange
 - **Flags:** a week-by-week strip implies typical results; the weeks come from the page's own timeline. No disclaimer on the image (owner rule).
