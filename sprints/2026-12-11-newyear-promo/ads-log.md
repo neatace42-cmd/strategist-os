@@ -183,3 +183,6 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   bottom pill "Shop The Real NutraEssence" (as the swipe). Still open: do copies of our product actually exist (Ad 7 flag 2)?
 - **Revision 3 (owner):** real Amazon + eBay logos top-right (owner's call; trademark use noted), smaller CTA pill, backgrounds = one brand
   tint: real side slightly darker peach #F6D3BD, fake side lighter #FCF1EA.
+- **H1 (version A) APPROVED by owner 2026-12-11.** Variables changed (owner): H2 = the fake-side product is a white POUCH (owner's
+  reference image) · H3 = the fake-side product is a BOTTLE (owner's reference image). Titles, lists, logos, stamp, CTA same as A.
+  Reference images used for shape only: blurred, no readable brand (a real brand under a "FAKE" stamp = defamation risk).
