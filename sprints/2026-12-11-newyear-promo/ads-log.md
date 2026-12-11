@@ -34,10 +34,10 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   B1G1 $29 (strike $78) · B2G2 $67 (strike $154) · B3G3 $105 (strike $230). Unticked (one-time): $39 · $77 · $115.
   Whole dollars, no cents (store prices are .00; auto-refill takes $10 off). So $29 and $67 are SUBSCRIPTION prices.
 - **Variable = the offer (owner revision 2026-12-11: no "WAS" anywhere):**
-  H1 price: "$39" cracked + slashed → "$29" · labels "ONE-TIME $39" / "WITH AUTO-REFILLS $29"
+  H1 price: "$78" cracked + slashed (the page's strike-through price) → "$29" · labels "$78" (struck through) / "NOW $29"
   H2 B1G1: "1" cracked + slashed → "2" · labels "1 JAR · $29" / "2 JARS · SAME $29"
   H3 B2G2: "2" cracked + slashed → "4" · labels "2 JARS · $67" / "4 JARS · SAME $67" (owner reversed the earlier "no money in B2G2")
-  All 3: small line under the bottom line "Prices with Auto-Refills. Cancel anytime."
+  Owner rule: no mention of auto-refill in the ads. Note: Auto-Refills is ticked by default on the page, so $29 / $67 are the prices a shopper sees first.
 - **Design:** white → cream background, faint thin orange line pattern in the corners, centre = one real jar (same in all 3),
   old number pale stone-grey cracked 3D with an ink slash, new number glossy 3D brand orange #D0551C, ink starburst badge, Poppins
 - **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept price-drop comparison (was/now) ·
