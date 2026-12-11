@@ -8,7 +8,7 @@ Rules for this series (owner, 2026-12-11): menopause angle (DHT is the cause; PS
 price shown as $29 (confirm US checkout); colours = website theme (Brand Kit v0.1: orange #D0551C, white,
 cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versions, one variable each.
 
-## Ad 1 · MENO_A34_P0_STAT (H1 control, H2, H3)
+## Ad 1 · MENO_A34_P0_STAT (H1 control, H2, H3) · status: APPROVED by owner 2026-12-11
 - **Swipe:** KoalaCloth "The Perfect 2026 Starter Pack" (dark band headline, 3 icons, bundle bottom-left, % burst, guarantee stamp, CTA pill)
 - **Brief:** `briefs/MENO_A34_P0_STAT_H1-H3_v1.md`
 - **Concept:** New Year "starter pack" bundle promo, product-led
@@ -23,3 +23,20 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   people none · palette brand-orange light
 - **Open:** confirm $29 at US checkout; optional edit = ink top band if too much orange
 - **Prompts:** full H1 prompt + H2/H3 edit prompts as given in chat on 2026-12-11 (orange-theme version); key specs captured above
+
+## Ad 2 · MENO_A35_P0_STAT (H1 price, H2 B1G1, H3 B2G2) · status: prompts given 2026-12-11
+- **Swipe:** Rejuvia sleep spray "Same nightly ritual. A very different price." (cracked old price slashed on the left, product centre,
+  big 3D new price on the right, starburst guarantee badge, "WAS / NOW" labels, one line at the bottom)
+- **Concept:** price-drop / old-vs-new comparison, product-led
+- **Final words (all):** headline "SAME DAILY RITUAL. / A VERY DIFFERENT DEAL." ("VERY DIFFERENT DEAL" orange italic) ·
+  badge "90-DAY MONEY-BACK GUARANTEE" · bottom line "FULLER-LOOKING HAIR, WITHOUT THE CLINIC PRICE."
+- **Variable = the offer (left number / right number / labels):**
+  H1 price: "$79" cracked + slashed → "$29" · labels "WAS $79.95" / "NOW $29"
+  H2 B1G1: "1" cracked + slashed → "2" · labels "BEFORE: 1 JAR" / "NOW: 2 JARS · BUY 1 GET 1 FREE"
+  H3 B2G2: "2" cracked + slashed → "4" · labels "BEFORE: 2 JARS" / "NOW: 4 JARS · BUY 2 GET 2 FREE"
+- **Design:** white → cream background, faint thin orange line pattern in the corners, centre = one real jar (same in all 3),
+  old number pale stone-grey cracked 3D with an ink slash, new number glossy 3D brand orange #D0551C, ink starburst badge, Poppins
+- **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept price-drop comparison (was/now) ·
+  seasonal none on image · offer price point / B1G1 / B2G2 · proof guarantee · mechanism none · people none · palette brand light
+- **Flags:** "WAS $79.95" = the site's compare-at price; a "was" price must be a real earlier selling price (FTC). $29 to confirm at US checkout.
+  Headline uses "deal" (not "price") so it fits all 3 offers and the headline stays constant.
