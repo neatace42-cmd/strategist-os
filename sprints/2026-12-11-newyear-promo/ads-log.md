@@ -113,7 +113,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept guarantee headline / risk reversal ·
   offer guarantee · proof customers + rating · mechanism none · people none · palette cream + ink + brand orange
 
-## Ad 7 · MENO_A40_P0_STAT (H1 "We're Sorry…", H2/H3 headings only) · status: prompts given 2026-12-11
+## Ad 7 · MENO_A40_P0_STAT (H1 "We're Sorry…", H2/H3 headings only) · status: APPROVED by owner 2026-12-11 (fact flags below still open)
 - **Swipe:** RealGood Essentials "We're Sorry…" letter (text-only founder letter on cream: copycats on Amazon, "we only sell direct",
   guarantee, key lines highlighted in neon yellow, logo sign-off)
 - **Concept:** founder apology / copycat warning letter (authority + scarcity of the "real" one), text-only, native-feeling
@@ -126,3 +126,17 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   copycat warning · offer guarantee · proof customers + dose + testing · mechanism none · people none · palette cream + brand orange
 - **FLAGS (owner must confirm before launch):** (1) we really do NOT sell on Amazon, Walmart or anywhere else; (2) copycats using our
   name or look really exist. Both are factual claims in the ad; if either is false, the ad is misleading.
+
+## Ad 8 · MENO_A41_P0_STAT (H1 free, H2 price, H3 supply: offer text only) · status: prompts given 2026-12-11
+- **Swipe:** Rosabella beetroot B1G1 (9:16, dark moody background, logo top-right, "BUY ONE" pill + huge "GET ONE FREE" with glowing
+  "FREE", 3 icon bullets, 2 bottles on a wooden pedestal, "SHOP NOW" pill, bottom banner "Free shipping over $50. 90-day money-back.")
+- **Concept:** dark premium offer static, product hero, B1G1
+- **Final words (H1):** pill "BUY ONE" · "GET ONE FREE" ("FREE" glowing orange) · bullets "2,000 mg cold-pressed pumpkin seed oil" /
+  "+ 200 mg saw palmetto" / "Third-party tested" · "SHOP NOW" · banner "Tracked delivery. 90-day money-back guarantee."
+  (no free-shipping line: the page doesn't offer it)
+- **Design:** 9:16, ink-black/charcoal background with warm orange rim light, real logo top-right, 2 real jars on a dark wood
+  pedestal (one forward, one raised behind), orange pill buttons, deep-orange bottom banner, Poppins
+- **Variables (offer text only, same picture):** H2 pill "NEW YEAR DEAL" + "2 JARS FOR $29" · H3 pill "2-MONTH SUPPLY" + "FOR JUST $29"
+  (B1G1 = 60 × 2 = 2-month supply, store data; $29 = live page price)
+- **Draft taxonomy tags:** segment MENO (broad) · funnel BOF · objective sales · format static · concept dark premium offer hero ·
+  offer B1G1 / price / supply framing · proof dose + testing + guarantee · mechanism none · people none · palette dark + brand orange
