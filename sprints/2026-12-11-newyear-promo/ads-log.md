@@ -7,6 +7,7 @@ purpose: running record of every final promo static made in this series, for the
 Rules for this series (owner, 2026-12-11): menopause angle (DHT is the cause; PSO + saw palmetto the answer);
 price shown as $29 (confirm US checkout); colours = website theme (Brand Kit v0.1: orange #D0551C, white,
 cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versions, one variable each.
+**Owner rule (from Ad 8 on): no CTA buttons inside the image** (Meta's own button does that job). Ad 1 still has "Get Yours Today →" in-image.
 
 ## Ad 1 · MENO_A34_P0_STAT (H1 control, H2, H3) · status: APPROVED by owner 2026-12-11
 - **Swipe:** KoalaCloth "The Perfect 2026 Starter Pack" (dark band headline, 3 icons, bundle bottom-left, % burst, guarantee stamp, CTA pill)
@@ -132,7 +133,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   "FREE", 3 icon bullets, 2 bottles on a wooden pedestal, "SHOP NOW" pill, bottom banner "Free shipping over $50. 90-day money-back.")
 - **Concept:** dark premium offer static, product hero, B1G1
 - **Final words (H1):** pill "BUY ONE" · "GET ONE FREE" ("FREE" glowing orange) · bullets "2,000 mg cold-pressed pumpkin seed oil" /
-  "+ 200 mg saw palmetto" / "Third-party tested" · "SHOP NOW" · banner "★★★★★ 45,000+ women · 90-day money-back guarantee" (owner: "tracked delivery" too weak;
+  "+ 200 mg saw palmetto" / "Third-party tested" · NO "SHOP NOW" button (owner) · banner "★★★★★ 45,000+ women · 90-day money-back guarantee" (owner: "tracked delivery" too weak;
   no free-shipping line: the page doesn't offer it)
 - **Design:** 9:16, ink-black/charcoal background with warm orange rim light, real logo top-right, 2 real jars on a dark wood
   pedestal (one forward, one raised behind), orange pill buttons, deep-orange bottom banner, Poppins
