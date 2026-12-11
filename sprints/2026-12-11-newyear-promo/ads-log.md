@@ -35,8 +35,11 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   Whole dollars, no cents (store prices are .00; auto-refill takes $10 off). So $29 and $67 are SUBSCRIPTION prices.
 - **Variable = the offer (owner revision 2026-12-11: no "WAS" anywhere):**
   H1 price: "$78" cracked + slashed (the page's strike-through price) → "$29" · labels "$78" (struck through) / "NOW $29"
-  H2 B1G1: "1" cracked + slashed → "2" · labels "1 JAR · $29" / "2 JARS · SAME $29"
-  H3 B2G2: "2" cracked + slashed → "4" · labels "2 JARS · $67" / "4 JARS · SAME $67" (owner reversed the earlier "no money in B2G2")
+  H2 B1G1 (owner revision: jars instead of numbers): left 1 jar as a cracked pale-stone sculpture, slashed → right 2 real orange jars + softgels;
+    centre jar removed, orange "SAME PRICE →" circle in its place · labels "1 JAR · $29" / "NOW 2 JARS · SAME $29"
+  H3 B2G2 (same jar layout): left 2 stone jars slashed → right 4 real orange jars · labels "2 JARS · $67" / "NOW 4 JARS · SAME $67"
+    (owner reversed the earlier "no money in B2G2")
+  H1 approved by owner 2026-12-11.
   Owner rule: no mention of auto-refill in the ads. Note: Auto-Refills is ticked by default on the page, so $29 / $67 are the prices a shopper sees first.
 - **Design:** white → cream background, faint thin orange line pattern in the corners, centre = one real jar (same in all 3),
   old number pale stone-grey cracked 3D with an ink slash, new number glossy 3D brand orange #D0551C, ink starburst badge, Poppins
