@@ -97,7 +97,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Review sources:** all 3 from the product-page review widget (read 2026-12-11), shortened only, not reworded; not checked against a Shopify export (none in data/reviews yet).
 - **Flags:** the quote is real; the woman is AI and is NOT the reviewer → no name on the sign; tick Meta's AI-content label (claims guide).
 
-## Ad 6 · MENO_A39_P0_STAT (H1 shedding, H2 fuller, H3 baby hairs: headlines only) · status: prompts given 2026-12-11
+## Ad 6 · MENO_A39_P0_STAT (H1 shedding, H2 fuller, H3 baby hairs: headlines only) · status: APPROVED by owner 2026-12-11
 - **Swipe:** bioroot labs turmeric "If your pain doesn't budge in 60 days, we'll buy your bottle back. No awkward questions" (4:5, plain
   light background, big left-aligned headline + one witty subline, product bottom-right with capsule spill, "Trusted by thousands" + stars bottom-left)
 - **Concept:** guarantee-as-headline (risk reversal), minimal, product-led
@@ -112,3 +112,17 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
   baby hairs filling in, visibly fuller hair)
 - **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept guarantee headline / risk reversal ·
   offer guarantee · proof customers + rating · mechanism none · people none · palette cream + ink + brand orange
+
+## Ad 7 · MENO_A40_P0_STAT (H1 "We're Sorry…", H2/H3 headings only) · status: prompts given 2026-12-11
+- **Swipe:** RealGood Essentials "We're Sorry…" letter (text-only founder letter on cream: copycats on Amazon, "we only sell direct",
+  guarantee, key lines highlighted in neon yellow, logo sign-off)
+- **Concept:** founder apology / copycat warning letter (authority + scarcity of the "real" one), text-only, native-feeling
+- **Final words:** see the prompt given 2026-12-11; signed "Amelia Thompson, Founder" (name from the product page); facts used:
+  mynutraessence.com only, 90-day money-back guarantee (no forms, no photos), 2,000 mg + 200 mg, cold-pressed, third-party tested,
+  45,000+ women, "copies often use 500–1,000 mg" (the page's own comparison)
+- **Design:** 1:1, warm cream background, centred Poppins ink text, key lines highlighted in soft orange (brand), real logo at the bottom
+- **Variables:** heading only: H1 "We're Sorry…" · H2 "A Warning From Our Founder" · H3 "Please Read Before You Buy Pumpkin Seed Oil"
+- **Draft taxonomy tags:** segment MENO (broad) · funnel MOF/BOF · objective sales/trust · format static · concept founder letter /
+  copycat warning · offer guarantee · proof customers + dose + testing · mechanism none · people none · palette cream + brand orange
+- **FLAGS (owner must confirm before launch):** (1) we really do NOT sell on Amazon, Walmart or anywhere else; (2) copycats using our
+  name or look really exist. Both are factual claims in the ad; if either is false, the ad is misleading.
