@@ -33,7 +33,7 @@ cream #FAF6F3, ink #121212, stars #FFC107, Poppins). Each ad = control + 2 versi
 - **Variable = the offer (left number / right number / labels):**
   H1 price: "$79" cracked + slashed → "$29" · labels "WAS $79.95" / "NOW $29"
   H2 B1G1: "1" cracked + slashed → "2" · labels "BEFORE: 1 JAR" / "NOW: 2 JARS · BUY 1 GET 1 FREE"
-  H3 B2G2: "2" cracked + slashed → "4" · labels "BEFORE: 2 JARS" / "NOW: 4 JARS · BUY 2 GET 2 FREE"
+  H3 B2G2: "2" cracked + slashed → "4" · labels "BEFORE: 2 JARS" / "NOW: 4 JARS · BUY 2 GET 2 FREE"  (owner: NO money value anywhere in B2G2)
 - **Design:** white → cream background, faint thin orange line pattern in the corners, centre = one real jar (same in all 3),
   old number pale stone-grey cracked 3D with an ink slash, new number glossy 3D brand orange #D0551C, ink starburst badge, Poppins
 - **Draft taxonomy tags:** segment MENO · funnel BOF · objective sales · format static · concept price-drop comparison (was/now) ·
