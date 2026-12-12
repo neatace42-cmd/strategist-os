@@ -63,3 +63,21 @@ Pattern used in the sheet: `S4P1-W50-NJ-G###)<var>-D1xPCxM2_AC7_MO-<funnel>-<MA>
 ## Open questions
 - Which strategist / editor codes to use (NJ / VNJ assumed) and the next G batch numbers.
 - Persuasion-lever codes are not in the Taxonomy tab (only text in the sheet).
+
+## Native 2 · "Biotin And Rosemary Oil Made My Hair Shed Worse, But She Helped Me…" (copy supplied by owner 2026-12-12)
+| Field | Selection | Code |
+|---|---|---|
+| Ad Concept | Menopausal women, DHT is the reason → PSO + SP | D1xPCxM2_AC7_MO |
+| Funnel | MOF | MOF |
+| Market Awareness | Problem Aware | MA2 |
+| Creative Format | Native | ESNIA |
+| Creative Approach | Personal Story | CAPS |
+| Persuasion Lever | Personal Experience (Authority second: the trichologist) | – |
+| Emotion | Curiosity | EMCU |
+| Media / Ad Type / Production | Static Image / Imitation / AI | ST / IM / PDAE |
+Ad name: S4P1-W50-NJ-G###)A-D1xPCxM2_AC7_MO-MOF-MA2-ESNIA-CAPS-ST-IM-EMCU-VNJ-PDAE
+Hypothesis: This native is a 1:1 imitation of the Nuora story structure, moved onto our DHT mechanism. The copy stays the same in A, B and C; I'm testing only the image. Confidence: (the owner's pick of image).
+Launch flags: unnamed first-person "customer" with invented results and an affiliate note = fabricated testimonial unless labelled a
+dramatisation or based on a real, approved customer; headline says biotin/rosemary oil made shedding worse (unsupported, rosemary
+never appears in the story); "chokes off the blood supply", "stop DHT", "clinical doses/strength", "gave me my hair back",
+"fakes … won't have the right clinical strength" go beyond the page and the claims guide.
