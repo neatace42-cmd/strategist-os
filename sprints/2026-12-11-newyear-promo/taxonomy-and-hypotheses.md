@@ -81,3 +81,22 @@ Launch flags: unnamed first-person "customer" with invented results and an affil
 dramatisation or based on a real, approved customer; headline says biotin/rosemary oil made shedding worse (unsupported, rosemary
 never appears in the story); "chokes off the blood supply", "stop DHT", "clinical doses/strength", "gave me my hair back",
 "fakes … won't have the right clinical strength" go beyond the page and the claims guide.
+
+## Native 3 · "I locked myself in my mother-in-law's guest bathroom on Christmas Eve…" (copy supplied by owner 2026-12-12)
+| Field | Selection | Code |
+|---|---|---|
+| Ad Concept | Menopausal women, DHT is the reason → PSO + SP | D1xPCxM2_AC7_MO |
+| Funnel | TOF | TOF |
+| Market Awareness | Problem Aware | MA2 |
+| Creative Format | Native | ESNIA |
+| Creative Approach | Narrative Storytelling | CANS |
+| Persuasion Lever | Personal Experience (Authority second: Aunt Claire, former nurse) | – |
+| Emotion | Fear / Concern (public humiliation → hope) | EMFC |
+| Media / Ad Type / Production | Static Image / Imitation / AI | ST / IM / PDAE |
+Ad name: S4P1-W50-NJ-G###)A-D1xPCxM2_AC7_MO-TOF-MA2-ESNIA-CANS-ST-IM-EMFC-VNJ-PDAE
+Hypothesis: Story-led native built on the family-photo trigger (Brand Brain trigger #3) and the Christmas moment, with the DHT mechanism
+told by a trusted relative. Copy fixed across A, B, C; testing only the image. Confidence: (the owner's pick of image).
+Meta: headline "The Christmas Photo That Changed My Hair" · description "90-day money-back guarantee".
+Launch flags: fictional first-person story with specific results and no "dramatisation" label = fabricated testimonial; "3-bottle
+protocol" doesn't exist (bundles are 2 / 4 / 6 jars); "blocks the enzyme" / "Nature's dual DHT blockers" / "chokes the micro-capillary" /
+"you have your density back" / week-by-week results stated as fact go beyond the page and the claims guide.
